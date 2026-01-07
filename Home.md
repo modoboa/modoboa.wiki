@@ -3,7 +3,7 @@
 Mail hosting made simple!
 
 - [Documentation](http://modoboa.readthedocs.io/en/latest/)
-- [Translate Modoboa](https://www.transifex.com/tonio/modoboa)
+- [Translate Modoboa](https://app.transifex.com/tonio/modoboa/dashboard/)
 - [Issues](https://github.com/modoboa/modoboa/issues) 
 
 ## Modoboa Plugins
