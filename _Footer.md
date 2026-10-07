@@ -1,1 +1,1 @@
-&copy; 2009-2022 Modoboa - All Rights Reserved.
+&copy; 2009-2026 Modoboa - All Rights Reserved.
